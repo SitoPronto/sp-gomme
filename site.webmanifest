@@ -1,0 +1,17 @@
+{
+  "name": "S.P.GOMME · Gommista a Viterbo",
+  "short_name": "S.P.GOMME",
+  "description": "Gommista a Viterbo, zona industriale Poggino: vendita e montaggio pneumatici, cambio gomme stagionale, equilibratura e riparazione forature.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
